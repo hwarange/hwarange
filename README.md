@@ -11,14 +11,29 @@ Spring Boot · FastAPI 백엔드 개발, Edge AI 최적화와 배포까지
 
 ---
 
-## 🙋‍♂️ About Me
+## 🛠 Tech Stack
 
-- 🤖 **LLM · RAG · LangGraph**를 활용한 AI Workflow와 검색 파이프라인을 개발했습니다.
-- ⚙️ **Spring Boot · FastAPI** 기반의 Backend 및 AI Serving API를 개발했습니다.
-- 🔍 Text-to-SQL, 멀티모달 검색, 추천 등 **AI 기반 검색 시스템**에 관심이 있습니다.
-- 👁️ YOLO · OCR · TensorRT를 활용한 **Computer Vision / Edge AI Pipeline**을 구축했습니다.
-- 🚀 AI 모델 자체뿐 아니라 **병목 분석과 성능 최적화**를 통해 실제 서비스에 적용하는 과정에 관심이 있습니다.
-- 🐳 Docker · AWS · Jenkins를 활용한 서비스 배포 및 운영 환경을 경험했습니다.
+### ⭐ Level 3 — Proficient
+`Python` `LangGraph` `RAG` `SQL`
+
+- 프로젝트 핵심 기능을 직접 설계하고 구현한 경험
+- 오류 분석 및 구조 개선 경험
+- 실제 서비스 형태의 AI 기능 개발 경험
+
+### ⭐ Level 2 — Experienced
+`FastAPI` `PostgreSQL` `MySQL` `PyTorch` `LangChain`  
+`YOLO` `PaddleOCR` `TensorRT` `ONNX` `Docker` `Git`  
+`Linux` `MQTT`
+
+- 프로젝트에 직접 적용한 경험
+- 문서와 레퍼런스를 참고해 기능 구현 가능
+
+### ⭐ Level 1 — Familiar
+`Java` `Spring Boot` `JavaScript` `HTML/CSS` `Vue.js`  
+`Jenkins` `Jetson Orin Nano` `Raspberry Pi`
+
+- 교육 또는 프로젝트에서 사용 경험
+- 기본 개념과 동작 방식 이해
 
 ---
 
